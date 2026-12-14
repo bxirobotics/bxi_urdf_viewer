@@ -1,9 +1,9 @@
 {
   "source": {
     "repository": "bxirobotics/bxi_controller_ros2",
-    "commit": "bc597efc822bd7ba0c24ebcb6e3dcf6c17fb3977",
+    "commit": "d64359f3eef2e1961ebaff4c0e130470350e503a",
     "resourceTrees": {
-      "resources": "30bce1d39dee3706544a58ace42bda889348508b"
+      "resources": "2e0ec123ae2ae2db65a7a1834b3a3766e0a900a8"
     }
   },
   "defaultModel": "elf3_dof31_head1",
@@ -2263,9 +2263,9 @@
       "files": [
         {
           "path": "elf3_dof31_head2_modelhand/urdf/elf3_dof31_head2_modelhand.urdf",
-          "url": "assets/ba88f4a7d8628acd02f79c0245b560cfa7a6421c.urdf",
-          "sizeBytes": 32186,
-          "downloadBytes": 32186
+          "url": "assets/d868317dd9fc96cb4fa793bfa004a247acdb0a70.urdf",
+          "sizeBytes": 32700,
+          "downloadBytes": 32700
         },
         {
           "path": "elf3_dof31_head2_modelhand/urdf/meshes/head_y_link.STL",
@@ -2461,9 +2461,9 @@
         },
         {
           "path": "elf3_dof31_head2_modelhand/urdf/meshes/torso_link.STL",
-          "url": "assets/07c03a279af79a512272f84336dd615c68140869.STL.gz",
-          "sizeBytes": 5000034,
-          "downloadBytes": 1950894
+          "url": "assets/baa70d4497daa3af671ab2aa3677a8b78d203b56.STL.gz",
+          "sizeBytes": 15890384,
+          "downloadBytes": 4541159
         },
         {
           "path": "elf3_dof31_head2_modelhand/urdf/meshes/waist_x_link.STL",
@@ -2485,8 +2485,8 @@
         }
       ],
       "repairs": [],
-      "sizeBytes": 19205760,
-      "downloadBytes": 6753729
+      "sizeBytes": 30096624,
+      "downloadBytes": 9344508
     }
   ]
 }
